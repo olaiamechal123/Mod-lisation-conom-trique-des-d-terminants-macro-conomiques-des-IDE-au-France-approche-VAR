@@ -7,7 +7,7 @@ Ce projet vise à modéliser les déterminants macroéconomiques des Investissem
 
 Examen des corrélations entre les flux d’IDE et leurs déterminants macroéconomiques potentiels.
 
-Analyse prédictive et dynamique des relations entre les IDE et ces déterminants à l’aide du cadre VAR .
+Analyse prédictive des relations entre les IDE et ces déterminants à l’aide du cadre VAR .
 
 ## Outils et technologies utilisés
 
